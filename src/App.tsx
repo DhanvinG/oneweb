@@ -358,10 +358,10 @@ function AccessibilityQuickStartSection() {
 
         <div className="max-w-[690px]">
           <p className="mb-4 font-mono text-sm font-black uppercase tracking-[0.16em] text-[#ff5a00]">Quick Start · 4 pages</p>
-          <h2 className="font-['Anton'] text-[clamp(2rem,8vw,4.75rem)] uppercase leading-[0.98] tracking-[-0.015em] text-[#10182f]">
+          <h1 className="font-['Anton'] text-[clamp(2rem,8vw,4.75rem)] uppercase leading-[0.98] tracking-[-0.015em] text-[#10182f]">
             <span className="block sm:whitespace-nowrap">Five Accessibility</span>
             <span className="block sm:whitespace-nowrap">Essentials</span>
-          </h2>
+          </h1>
           <p className="mt-7 max-w-[620px] text-lg font-semibold leading-relaxed md:text-xl">
             Check your website in ten minutes with five simple accessibility checks: color contrast, alternative text, captions, keyboard access, and clear form labels.
           </p>
