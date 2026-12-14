@@ -512,7 +512,7 @@ function CourseOverview({
 }
 
 export default function LearningHub({ header }: { header: React.ReactNode }) {
-  const isLocalPreview = window.location.hostname === '127.0.0.1' || window.location.hostname === 'localhost';
+  const isLocalPreview = typeof window !== 'undefined' && ['127.0.0.1', 'localhost'].includes(window.location.hostname);
   const isAdminPreview = isLocalPreview && new URLSearchParams(window.location.search).get('admin') === '1';
   const initialProgress = useMemo(loadProgress, []);
   const [completedLessonIds, setCompletedLessonIds] = useState<string[]>(initialProgress.completedLessonIds);
@@ -525,7 +525,7 @@ export default function LearningHub({ header }: { header: React.ReactNode }) {
   const [openModules, setOpenModules] = useState<Set<number>>(new Set([1]));
   const [isContentsOpen, setIsContentsOpen] = useState(false);
   const [isTakeawaysOpen, setIsTakeawaysOpen] = useState(false);
-  const [isCompactViewport, setIsCompactViewport] = useState(() => window.matchMedia('(max-width: 960px)').matches);
+  const [isCompactViewport, setIsCompactViewport] = useState(() => typeof window !== 'undefined' && window.matchMedia('(max-width: 960px)').matches);
   const lessonHeadingRef = useRef<HTMLHeadingElement>(null);
 
   const activeLesson = allLessons.find((lesson) => lesson.id === activeLessonId) ?? allLessons[0];
@@ -538,7 +538,7 @@ export default function LearningHub({ header }: { header: React.ReactNode }) {
   const finalUnlocked = isAdminPreview || (completedLessonIds.length === allLessons.length && passedModuleCount === courseModules.length);
 
   useEffect(() => {
-    document.title = 'Learning Hub | OneWeb';
+    document.title = 'Learning Hub | OneWeb4All';
   }, []);
 
   useEffect(() => {
@@ -893,7 +893,7 @@ export default function LearningHub({ header }: { header: React.ReactNode }) {
 
       {screen !== 'lesson' && (
         <footer className="hub-footer">
-          <p>© {new Date().getFullYear()} OneWeb. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} OneWeb4All. All rights reserved.</p>
         </footer>
       )}
     </div>

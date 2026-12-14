@@ -358,10 +358,10 @@ function AccessibilityQuickStartSection() {
 
         <div className="max-w-[690px]">
           <p className="mb-4 font-mono text-sm font-black uppercase tracking-[0.16em] text-[#ff5a00]">Quick Start · 4 pages</p>
-          <h2 className="font-['Anton'] text-[clamp(2rem,8vw,4.75rem)] uppercase leading-[0.98] tracking-[-0.015em] text-[#10182f]">
+          <h1 className="font-['Anton'] text-[clamp(2rem,8vw,4.75rem)] uppercase leading-[0.98] tracking-[-0.015em] text-[#10182f]">
             <span className="block sm:whitespace-nowrap">Five Accessibility</span>
             <span className="block sm:whitespace-nowrap">Essentials</span>
-          </h2>
+          </h1>
           <p className="mt-7 max-w-[620px] text-lg font-semibold leading-relaxed md:text-xl">
             Check your website in ten minutes with five simple accessibility checks: color contrast, alternative text, captions, keyboard access, and clear form labels.
           </p>
@@ -456,7 +456,7 @@ function AccessibilityGuidePage() {
       </main>
 
       <footer className="border-t-[3px] border-black bg-black px-6 py-7 text-center text-sm font-medium text-white">
-        © {new Date().getFullYear()} OneWeb. All rights reserved.
+        © {new Date().getFullYear()} OneWeb4All. All rights reserved.
       </footer>
     </div>
   );
@@ -470,7 +470,7 @@ function FiveSimpleChecksPage() {
         <AccessibilityQuickStartSection />
       </main>
       <footer className="border-t-[3px] border-black bg-black px-6 py-7 text-center text-sm font-medium text-white">
-        © {new Date().getFullYear()} OneWeb. All rights reserved.
+        © {new Date().getFullYear()} OneWeb4All. All rights reserved.
       </footer>
     </div>
   );
@@ -511,7 +511,7 @@ function FlyersPage() {
         </div>
       </main>
       <footer className="border-t-[3px] border-black bg-black px-6 py-7 text-center text-sm font-medium text-white">
-        © {new Date().getFullYear()} OneWeb. All rights reserved.
+        © {new Date().getFullYear()} OneWeb4All. All rights reserved.
       </footer>
     </div>
   );
@@ -698,14 +698,14 @@ function PartnershipsPage() {
         </main>
 
         <footer className="border-b border-white/20 bg-black px-6 py-8 text-white">
-          <p className="text-center text-sm font-medium md:text-base">© {new Date().getFullYear()} OneWeb. All rights reserved.</p>
+          <p className="text-center text-sm font-medium md:text-base">© {new Date().getFullYear()} OneWeb4All. All rights reserved.</p>
         </footer>
       </div>
     </div>
   );
 }
 
-export default function App() {
+export default function App({ pathname = window.location.pathname }: { pathname?: string } = {}) {
   const [showBanner, setShowBanner] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
@@ -716,7 +716,7 @@ export default function App() {
     return () => window.removeEventListener('scroll', updateNavigation);
   }, []);
 
-  const currentPath = window.location.pathname.replace(/\/+$/, '');
+  const currentPath = pathname.replace(/\/+$/, '');
 
   if (currentPath === '/partnerships') {
     return <PartnershipsPage />;
@@ -911,7 +911,7 @@ export default function App() {
           </div>
 
           <p className="mt-6 max-w-xl text-center text-[19px] leading-[1.6] font-medium font-sans z-20 relative">
-            We’re building a future where everyone can access<br className="hidden md:block"/>
+            At OneWeb4All, we’re building a future where everyone can access<br className="hidden md:block"/>
             and use the web independently.
           </p>
 
@@ -1810,7 +1810,7 @@ export default function App() {
       <footer className="relative z-20 isolate border-b border-white/20 bg-black px-6 py-8 text-white md:px-12">
         <div className="mx-auto max-w-[1560px]">
           <p className="text-center text-sm font-medium md:text-base">
-            © {new Date().getFullYear()} OneWeb. All rights reserved.
+            © {new Date().getFullYear()} OneWeb4All. All rights reserved.
           </p>
         </div>
       </footer>

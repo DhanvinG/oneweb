@@ -1,12 +1,15 @@
 {
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/academy", "destination": "/learning-hub", "permanent": true },
+    { "source": "/accessibility-guide", "destination": "/digital-accessibility-guide", "permanent": true },
+    { "source": "/five-simple-accessibility-checks", "destination": "/five-accessibility-essentials", "permanent": true }
+  ],
   "rewrites": [
     {
       "source": "/partner-kit",
       "destination": "/OneWeb_Partnership_Overview.pdf"
-    },
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
     }
   ]
 }
